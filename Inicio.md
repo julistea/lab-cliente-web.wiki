@@ -10,7 +10,7 @@ La app debe cumplir con los siguientes requisitos:
 > Recurso:
 > https://responsively.app/
 
-### 2. UX: 
+### 2. UX
 > El diseño debe ser consistente en toda la aplicación, utilizando una paleta de colores, tipografía y elementos visuales coherentes.
 > 
 > Recursos:
@@ -23,7 +23,7 @@ La app debe cumplir con los siguientes requisitos:
 > 
 > https://sweetalert2.github.io/
 
-### 3. Políticas de accesibilidad:
+### 3. Políticas de accesibilidad
 > Utilizar etiquetas semánticas de HTML 5 para el estructurado de la página como \<header>, \<nav>, \<main>, \<section>, \<footer>, entre otros. 
 > 
 > Recursos:
@@ -32,7 +32,7 @@ La app debe cumplir con los siguientes requisitos:
 > 
 > https://www.w3schools.com/tags/tag_html.asp
 
-### 4. Tecnologías: 
+### 4. Tecnologías
 > HTML 5
 > 
 > CSS3 (se recomienda usar Bootstrap 5 https://getbootstrap.com/)
